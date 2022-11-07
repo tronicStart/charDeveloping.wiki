@@ -3,4 +3,4 @@
 ## ¿En que se trabaja actualmente?
 Actualmente se esta desarrollando la libreria **chardeveloping** para añadirla al programa. Tambien se esta trabajando en una ventana completa para dejar de usar la de dialogo y poder tener mas opciones.
 ## ¿Como funciona?
-El funcionamiento no es muy complicado. Actualmente en la ventana de dialogo(temporal) hay un menu con diferentes opciones y nos inputs con dos botones y la ventana de cmd o terminal para ver los assets creados y de mas.
+El funcionamiento no es muy complicado. Actualmente en la ventana de dialogo(temporal) hay un menu con diferentes opciones y dos inputs con dos botones y la ventana de cmd o terminal para ver los assets creados y de mas.
