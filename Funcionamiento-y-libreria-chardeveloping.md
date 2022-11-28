@@ -27,4 +27,7 @@ Antes cada uno de estos archivos son estructuras que **charDeveloping** crear pa
 
 **Crear Scene**: Este crear un archivo con la extensión *.scene o *.sce. Una vez escrito el nombre de la Scene en el primer input y despues dar click en: struct > crear Scene y aparece un edito basico con algunos caracteres para ayudar o facilita crearlos.(Una vez terminado para salir escribe 33)
 
-**Comands y Projects** No funcionan por el momento.
+**Projects** Aqui se encontraran todas la opciones de creación de proyectos.
+La que actualmente funciona es la de **Iniciar proyecto** la cual crea una carpeta con un archivo principal 
+y para crear un proyecto solo se necesita: escribir el nombre del proyecto con una / el final como por ejemplo: nameProject/
+Y listo.
